@@ -9,6 +9,7 @@
 *.local
 *.local.*
 /config/local/
+/**/config/local/
 .secrets/
 secrets/
 credentials.json

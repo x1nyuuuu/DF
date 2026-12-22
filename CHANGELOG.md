@@ -4,6 +4,8 @@
 
 ## 未发布
 
+- 增加 [Windows 工具清单](shared/tools/README.md)、离线环境检查及[人物采集脚本与测试](drama/workflows/README.md)。
+
 - 按游戏复盘、AI 短剧、资讯与活动、改枪教学拆分仓库，保留 GP、DR、NW、WP 编号。
 - 拆分项目文档与业务文档，分离短剧原设、剧本、作品、参考档案和生产档案。旧路径迁移见[目录规范](docs/仓库目录规范.md)。
 - 明确复盘由创作者提供，配音与画面对齐交给 OpenChatCut。
